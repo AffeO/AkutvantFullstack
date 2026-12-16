@@ -52,7 +52,6 @@ function HospitalCard({ hospital }) {
           </svg>
           <span className="font-medium">{getWaitStatusText(hospital.waitStatus)}</span>
         </div>
-        <span className="text-xs">Uppdaterad {hospital.lastUpdated}</span>
       </div>
 
       {/* Phone */}
@@ -111,22 +110,11 @@ function HospitalCard({ hospital }) {
               <svg className="w-5 h-5 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
               </svg>
-              Väntetid senaste timmarna
+              Väntetidshistorik
             </h4>
-            <div className="flex gap-2">
-              <div className="flex-1 bg-green-50 border border-green-200 rounded p-2 text-center">
-                <div className="text-xs text-gray-600">14:00</div>
-                <div className="font-semibold text-green-700">20 min</div>
-              </div>
-              <div className="flex-1 bg-green-50 border border-green-200 rounded p-2 text-center">
-                <div className="text-xs text-gray-600">15:00</div>
-                <div className="font-semibold text-green-700">25 min</div>
-              </div>
-              <div className="flex-1 bg-green-50 border border-green-200 rounded p-2 text-center">
-                <div className="text-xs text-gray-600">Nu</div>
-                <div className="font-semibold text-green-700">{hospital.waitTime} min</div>
-              </div>
-            </div>
+            <p className="text-sm text-gray-600">
+              Väntetidshistorik visas inte i demoversionen.
+            </p>
           </div>
 
           {/* Faciliteter */}
@@ -161,7 +149,9 @@ function HospitalCard({ hospital }) {
               </svg>
               Adress
             </h4>
-            <p className="text-sm text-gray-600">Sankt Göransgatan 1, 112 81 Stockholm</p>
+            <p className="text-sm text-gray-600">
+              {hospital.address?.trim() || 'Adress saknas'}
+            </p>
           </div>
 
           {/* Tips */}

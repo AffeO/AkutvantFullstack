@@ -29,10 +29,10 @@ function HomePage({ onNavigateToList }) {
           {/* Title - Left Side */}
           <div className="flex-1 space-y-4">
             <h2 className="text-2xl font-bold text-gray-900 leading-tight">
-              Realtidsinformation om väntetider
+              Demo: väntetider på akutmottagningar
             </h2>
             <p className="text-gray-600 text-base">
-              Se aktuella väntetider på akutmottagningar i Stockholm
+              Utforska en prototyp med simulerade väntetider i Stockholm
             </p>
           </div>
 
@@ -45,7 +45,7 @@ function HomePage({ onNavigateToList }) {
                 </svg>
                 <div className="space-y-0.5">
                   <div className="text-base font-bold text-gray-900">AKUTVÄNT</div>
-                  <div className="text-xs text-gray-600 tracking-wide">VÅRD I REALTID</div>
+                  <div className="text-xs text-gray-600 tracking-wide">DEMO</div>
                 </div>
               </div>
             </div>
@@ -64,7 +64,7 @@ function HomePage({ onNavigateToList }) {
 
           {/* Info Banner */}
           <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-4 text-sm text-yellow-800">
-            ⓘ Detta är en pilot-version med simulerad data
+            ⓘ Demodata – väntetiderna ska inte användas för att välja akutmottagning.
           </div>
         </div>
       </div>
@@ -91,9 +91,9 @@ function HomePage({ onNavigateToList }) {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                   </svg>
                 </div>
-                <h3 className="text-xl font-semibold text-gray-900">Realtidsdata</h3>
+                <h3 className="text-xl font-semibold text-gray-900">Simulerade väntetider</h3>
                 <p className="text-gray-600">
-                  Uppdaterad information varje minut för korrekt väntetid
+                  Exempel på hur väntetider kan visas
                 </p>
               </div>
 
@@ -130,14 +130,10 @@ function HomePage({ onNavigateToList }) {
       {/* Stats Section */}
       <div className="bg-gray-800 text-white">
         <div className="max-w-4xl mx-auto px-6 py-16">
-          <div className="grid md:grid-cols-3 gap-8 text-center">
+          <div className="grid md:grid-cols-2 gap-8 text-center">
             <div>
               <div className="text-4xl font-bold mb-2">15+</div>
               <div className="text-blue-100">Akutmottagningar</div>
-            </div>
-            <div>
-              <div className="text-4xl font-bold mb-2">~2 min</div>
-              <div className="text-blue-100">Uppdateringsintervall</div>
             </div>
             <div>
               <div className="text-4xl font-bold mb-2">24/7</div>
@@ -207,9 +203,8 @@ function HomePage({ onNavigateToList }) {
               <h3 className="text-3xl font-bold text-gray-900 text-center">Om Akutvänt</h3>
               <div className="space-y-4 text-gray-800">
                 <p className="leading-relaxed">
-                  Akutvänt visar realtidsinformation om väntetider på akutmottagningar. 
-                  Genom transparent information kan patienter välja mindre belastade akutmottagningar, 
-                  vilket minskar stress och optimerar vårdflöden.
+                  Akutvänt är en prototyp som visar hur information om väntetider på akutmottagningar kan presenteras.
+                  Väntetiderna i demot är simulerade och är inte underlag för vårdbeslut.
                 </p>
                 <p className="leading-relaxed">
                   Forskning visar högre patienttillfredsställelse med vänteidsinformation. 

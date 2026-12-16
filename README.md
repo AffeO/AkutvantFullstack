@@ -31,7 +31,7 @@
 
 
 
-- Lista över akutmottagningar med realtidsdata
+- Lista över akutmottagningar med simulerade väntetider (demodata)
 
 - Sökfunktion
 
