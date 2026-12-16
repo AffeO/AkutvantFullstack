@@ -90,7 +90,7 @@ function HospitalList({ onNavigateBack }) {
             Akutmottagningarnas väntetider
           </h2>
           <p className="text-sm text-gray-600">
-            Hitta närmaste akutmottagning med kortast väntetid. Uppdateras i realtid.
+            Demodata – väntetiderna ska inte användas för att välja akutmottagning.
           </p>
         </div>
 
@@ -192,9 +192,6 @@ function HospitalList({ onNavigateBack }) {
       {/* Footer */}
       <footer className="border-t border-gray-200 mt-8">
         <div className="max-w-md mx-auto px-6 py-8 text-center space-y-2">
-          <p className="text-sm text-gray-600">
-            Data uppdaterades senast: idag 14:30
-          </p>
           <p className="text-sm text-gray-600">
             Ring alltid <span className="font-semibold text-red-600">112</span> vid akuta livhotande situationer
           </p>
